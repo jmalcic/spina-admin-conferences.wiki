@@ -1,0 +1,35 @@
+* Institutions
+  * Name
+  * City
+* Rooms
+  * Institution
+  * Building
+  * Number
+* Conferences
+  * Institution
+  * Start date
+  * Finish date
+* Presentation types
+  * Conference
+  * Rooms
+  * Name
+  * Duration
+* Delegates
+  * First name
+  * Last name
+  * Institution
+  * Email address
+  * Website
+  * Conferences
+  * Dietary requirements
+* Dietary requirements
+  * Name
+* Presentations
+  * Conference
+  * Presentation type
+  * Title
+  * Room
+  * Date
+  * Start time
+  * Abstract
+  * Presenters
