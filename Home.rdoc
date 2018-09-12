@@ -1,1 +1,1 @@
-This is the `collect` wiki, which provides further information on the usage of this plugin.
+This is the +collect+ wiki, which provides further information on the usage of this plugin.
