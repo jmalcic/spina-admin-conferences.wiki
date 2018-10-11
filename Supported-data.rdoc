@@ -1,4 +1,4 @@
-You can use +collect+ to keep track of the following data:
+You can use + spina-conferences+ to keep track of the following data:
 
 * Institutions
   * Name
