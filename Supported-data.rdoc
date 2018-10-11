@@ -3,6 +3,7 @@ You can use + spina-conferences+ to keep track of the following data:
 * Institutions
   * Name
   * City
+  * Logo
 * Rooms
   * Institution
   * Building
